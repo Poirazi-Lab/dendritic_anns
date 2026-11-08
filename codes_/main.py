@@ -137,10 +137,19 @@ elif model_type == 13:
     # dendritic ANN with local RFs + dendritic coupling (dANN-C)
     conventional = False # with dendrites
     rfs = True
-    sparse = False
     rfs_type = 'dendritic' 
     coupled = True
     input_sample = None
+elif model_type == 14:
+    # dANN-C-DL, baby of dann-C (model 13) and dann-R-DL (model 15)
+    conventional = False
+    rfs = True
+    rfs_type = 'dendritic'
+    sign_constrained = True
+    neg_fraction = 0.3
+    coupled = True
+    input_sample = None
+
 elif model_type == 15:
     # dANN-R-DL, new version: 30% forced <= 0, fixed for the whole
     # training run, with local RFs, and humanized network
@@ -149,6 +158,7 @@ elif model_type == 15:
     rfs_type = 'dendritic'
     sign_constrained = True
     neg_fraction = 0.3
+
 
 sigma = float(sys.argv[6])
 # Get the data
