@@ -166,3 +166,6 @@ tests_pablo.ipynb
 
 DATA/
 DATASETS/
+
+#vscode configs
+.vscode/
