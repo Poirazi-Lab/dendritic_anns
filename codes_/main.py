@@ -132,9 +132,11 @@ Masks = make_masks(
     num_classes,
     channels,
     conventional=conventional,
+    sparse=sparse,
     rfs=rfs,
     rfs_type=rfs_type,
     rfs_mode='random',
+    input_sample=input_sample,
     seed=trial,
 )
 
