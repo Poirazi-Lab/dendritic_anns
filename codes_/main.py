@@ -149,7 +149,6 @@ elif model_type == 14:
     neg_fraction = 0.3
     coupled = True
     input_sample = None
-
 elif model_type == 15:
     # dANN-R-DL, new version: 30% forced <= 0, fixed for the whole
     # training run, with local RFs, and humanized network
